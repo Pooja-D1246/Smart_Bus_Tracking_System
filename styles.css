@@ -1,0 +1,55 @@
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+  font-family: Arial, sans-serif; 
+}
+
+html, body {
+  height: 100%;
+}
+
+#app { 
+  display: flex; 
+  flex-direction: column; 
+  height: 100vh; 
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #0f6cbf;
+  color: white;
+}
+
+main {
+  display: flex;
+  flex: 1;        /* FILL REMAINING HEIGHT */
+  min-height: 0;  /* ALLOW CHILD TO EXPAND */
+}
+
+#map {
+  flex: 1;
+  min-height: 0;  /* REQUIRED */
+}
+
+aside#info {
+  width: 290px;
+  background: #f7f7f7;
+  padding: 25px;
+  border-left: 1px solid #ddd;
+  overflow: auto;
+}
+
+button { 
+  padding: 6px 10px; 
+  border-radius: 6px; 
+  cursor: pointer;
+}
+
+.leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+}

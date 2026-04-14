@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Smart Bus Tracker — Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Smart Bus Tracker Simulation</h1>
+      <div class="controls">
+        <label><input id="modeToggle" type="checkbox" /> Use Firebase (cloud)</label>
+        <button id="startBtn">Start Simulation</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="map"></div>
+      <aside id="info">
+        <h3>Bus Info</h3>
+        <p><strong>ID:</strong> <span id="busId">bus1</span></p>
+        <p><strong>Status:</strong> <span id="status">Idle</span></p>
+        <p><strong>ETA to last stop:</strong> <span id="eta">—</span></p>
+        <p><strong>Seats available:</strong> <span id="seats">40/40</span></p>
+
+        <button id="issueBtn">Issue Ticket</button>
+        <button id="cancelBtn">Passenger Exit</button>
+        <p><strong>Passengers:</strong> <span id="passengers">0</span></p>
+        <h4>Instructions</h4>
+        <ol>
+          <li>Click <em>Start Simulation</em>.</li>
+          <li>If using Firebase, DB path used: <code>/buses/bus1</code>.</li>
+        </ol>
+      </aside>
+    </main>
+
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Firebase (optional, v8 namespaced for simplicity) -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
