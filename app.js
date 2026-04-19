@@ -6,14 +6,14 @@
 
 /* ----- Paste your Firebase config here (from your message). ----- */
 const firebaseConfig = {
-  apiKey: "AIzaSyC-YgytxxzAWCbzcfoTdyXT4sHgthg0IJs",
-  authDomain: "bus-traker-9b775.firebaseapp.com",
-  databaseURL: "https://bus-traker-9b775-default-rtdb.firebaseio.com",
-  projectId: "bus-traker-9b775",
-  storageBucket: "bus-traker-9b775.firebasestorage.app",
-  messagingSenderId: "674775768620",
-  appId: "1:674775768620:web:563453595019f5266c3b89",
-  measurementId: "G-92NN1Z74FE"
+  apiKey: "",
+  authDomain: "",
+  databaseURL: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+  measurementId: ""
 };
 
 /* ---------------- configuration ---------------- */
